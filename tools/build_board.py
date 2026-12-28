@@ -21,6 +21,8 @@ for cc, b in BORDERS.items():
     if n:
         s = load(folder(cc) + '/source.json')
         e['s'] = dict(a=s['attribution'], p=s.get('grid_period', ''), u=s['url'])
+        if s.get('count_label'):
+            e['s']['count_label'] = s['count_label']
     if n >= 3:
         R = [(int(round(float(r['lon_west']) / CELL)), int(round(float(r['lat_south']) / CELL)), int(r['strokes'])) for r in csv.DictReader(open(folder(cc) + '/grid.csv'))]
         den = [math.log(v / math.cos(math.radians(y * CELL + .05))) for x, y, v in R]

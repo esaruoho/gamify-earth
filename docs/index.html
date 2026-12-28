@@ -47,7 +47,7 @@ const prompt_=k=>k?`Read AGENTS.md in ${REPO}. Light up ${E[k].n} (${k}): it is 
 function card(k){const e=k&&E[k];let h;
  if(!e)h=`<h2>The Earth starts dark</h2><p>Each country lights up when someone brings its lightning data. Finland was first.</p><p>Pick a dark country and send your agent.</p>`;
  else{h=`<h2>${esc(e.n)}</h2><div class="lv">${[1,2,3,4,5].map(i=>`<i class="${i<=e.l?'on':''}"></i>`).join('')}</div><p>Level ${e.l} of 5: ${LEVELS[e.l]}${e.l?'':'. '+(e.last?'The final level.':DIFF[e.d]+(e.tried?', and someone has already tried.':'.'))}</p>`;
-  if(e.t)h+=`<p>${e.t.toLocaleString('en')} strokes to the ground.<br>${esc(e.s.p)}.</p>`;
+  if(e.t)h+=`<p>${e.t.toLocaleString('en')} ${esc(e.s.count_label || 'strokes to the ground')}.<br>${esc(e.s.p)}.</p>`;
   h+=e.l?`<p class="d">Data: ${esc(e.s.a)}</p>`:`<p>${link(e.k)}</p>`;
   if(e.last)h+=`<p>It waits until the rest of the Earth is lit.</p>`}
  if(!e||(e.l<5&&!e.last))h+=`<p><button class="go" id="cp">Copy the task for your agent</button></p>`;

@@ -1,0 +1,16 @@
+{
+  "country": "DK",
+  "source": "Danish Meteorological Institute (DMI), Open Data, triangulated lightning observations",
+  "url": "https://www.dmi.dk/friedata/dokumentation/lightning-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Danish Meteorological Institute (DMI), CC BY 4.0; converted and aggregated",
+  "access": "open, no account or key; DMI terms apply",
+  "data_from": "2002",
+  "strokes_are": "Ground-network triangulated observations, one located feature per row; codes 0/1 ground, 2 cloud. A feature can represent multiple strokes, but counts are observations, not summed multiplicities. The map excludes cloud observations. DMI documents 0.5–2 km position accuracy; no per-event error provided.",
+  "found_how": "Followed DK clue in GAPS.md to DMI lightning API documentation and its bulk-download instructions. Year ZIPs contain newline-delimited GeoJSON observations in daily TXT files. No pagination or API key required. Converted only observation coordinates, UTC time, type and signed amplitude; retained one location per feature. See https://www.dmi.dk/friedata/dokumentation/download-data and https://www.dmi.dk/friedata/dokumentation/lightning-data-api.",
+  "years_in_grid": 5,
+  "grid_period": "May to September, 2021–2025",
+  "count_label": "ground-lightning observations",
+  "terms_url": "https://www.dmi.dk/friedata/dokumentation/terms-of-use"
+}
