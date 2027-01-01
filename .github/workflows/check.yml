@@ -8,4 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/validate.py
-      - run: python3 tools/build_board.py && python3 tools/aurora.py && python3 tools/sea.py && python3 tools/rain.py && python3 tools/snow.py && python3 tools/rivers.py && python3 tools/volcanoes.py && python3 tools/groundwater.py && python3 tools/efield.py && python3 tools/radiation.py && python3 tools/sealevel.py && python3 tools/magnetic.py && python3 tools/cosmic.py && git diff --exit-code
+      - run: python3 tools/build_board.py && python3 tools/aurora.py && python3 tools/sea.py && python3 tools/rain.py && python3 tools/snow.py && python3 tools/rivers.py && python3 tools/volcanoes.py && python3 tools/groundwater.py && python3 tools/efield.py && python3 tools/radiation.py && python3 tools/sealevel.py && python3 tools/magnetic.py && python3 tools/cosmic.py && python3 tools/air.py && git diff --exit-code

@@ -1,11 +1,11 @@
 """Air quality in Finland: hourly values from the towns' and the Finnish Meteorological Institute's stations. CC BY 4.0, no key.
-usage: python3 air/FI/fetch.py OUTDIR [first year]          One file a week: OUTDIR/NETWORK/YYYY-MM-DD.csv.gz. Weeks already there are not asked for again.
+usage: python3 air/FI/fetch.py OUTDIR [first year]          One file a week: OUTDIR/NETWORK/YYYY-MM-DD.csv.gz. Finished weeks already there are not asked for again.
 The service allows 1,000 requests in 5 minutes for each address, so this asks at most 2 a second, 4 at a time."""
 import datetime as D, gzip, os, re, sys, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 U = 'https://opendata.fmi.fi/wfs?service=WFS&version=2.0.0&request=getFeature&storedquery_id={}::observations::airquality::hourly::multipointcoverage&parameters={}&bbox=19,59,32,71&starttime={}T00:00:00Z&endtime={}T23:00:00Z'
 WHAT = ['PM25_PT1H_avg', 'PM10_PT1H_avg', 'NO2_PT1H_avg', 'O3_PT1H_avg']
-OUT, FIRST = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 1994
+OUT, FIRST = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 1985
 LOCK, NEXT = threading.Lock(), [0.]
 
 
@@ -17,7 +17,7 @@ def turn():
 
 def week(a):
     net, d = a; p = f'{OUT}/{net}/{d}.csv.gz'
-    if os.path.exists(p):
+    if os.path.exists(p) and d + D.timedelta(days=6) < D.date.today():
         return 0
     for k in range(5):
         turn()
@@ -42,7 +42,7 @@ def week(a):
 
 if __name__ == '__main__':
     for n in ('urban', 'fmi'): os.makedirs(f'{OUT}/{n}', exist_ok=True)
-    a, end, W = D.date(FIRST, 1, 1), D.date.today() - D.timedelta(days=7), []
+    a, end, W = D.date(1994, 1, 1) - D.timedelta(days=7 * ((D.date(1994, 1, 1) - D.date(FIRST, 1, 1)).days // 7)), D.date.today() - D.timedelta(days=1), []
     while a <= end: W += [(n, a) for n in ('urban', 'fmi')]; a += D.timedelta(days=7)
     with ThreadPoolExecutor(4) as X: R = list(X.map(week, W))
     bad = [r for r in R if isinstance(r, str)]; print(len(W), 'weeks,', sum(r for r in R if not isinstance(r, str)), 'rows,', len(bad), 'failed', bad[:5]); sys.exit(bool(bad))

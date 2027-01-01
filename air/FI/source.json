@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Finnish towns and the Finnish Meteorological Institute, open data: hourly air quality observations",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://en.ilmatieteenlaitos.fi/open-data-licence",
+  "attribution": "Finnish Meteorological Institute and Finnish towns, CC BY 4.0, processed",
+  "access": "Open, no key. WFS stored queries urban::observations::airquality::hourly and fmi::observations::airquality::hourly. The map reads the live values straight from the institute.",
+  "period": "January 1985 to December 2026, every hour",
+  "measures": "Fine particles (PM2.5), coarse dust (PM10), nitrogen dioxide and ozone, hourly means, micrograms in a cubic metre. The map's colour is Finland's air quality index.",
+  "found_how": "esaruoho asked for air quality as a layer. The institute's list of stored queries has two for hourly air quality: its own stations, and the towns'.",
+  "finding": "New Year's fireworks more than double the fine particles in the air for three hours. Since 2005 car exhaust and fine particles have halved."
+}
