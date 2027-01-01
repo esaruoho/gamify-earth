@@ -173,6 +173,17 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /MAGNETIC -->
 
+## The cosmic radiation layer
+**[Open the cosmic radiation map](https://esaruoho.github.io/gamify-earth/#COSMIC)**: particles from exploded stars, counted in Oulu since 1964, live. **[A storm from the Sun shields us for days, and lightning does not seem to care](cosmic/FI/test.md)**. Bring your own country's station: [how to play](COSMIC.md).
+
+<!-- COSMIC -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /COSMIC -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -196,6 +207,7 @@ The same Earth, one measurement at a time.
 - [x] **Radiation from the ground and the sky:** live stations and volunteers, with Finland measured
 - [x] **Sea level:** the height of the sea against the rising land, live, with Finland measured
 - [x] **Magnetic field:** where a compass points anywhere on Earth, and what moves it, with Finland measured
+- [x] **Cosmic radiation:** what reaches the ground from space, live, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **2. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Sharper strikes from NASA in Florida [come back to tall towers, but to no spot on open ground that holds up](countries/US/repeat/test.md). Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
 

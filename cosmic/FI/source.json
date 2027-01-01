@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Oulu Cosmic Ray Station, Sodankylä Geophysical Observatory, University of Oulu",
+  "url": "https://cosmicrays.oulu.fi/",
+  "licence": "Research, education and public non-commercial services only. Commercial use: ask the station.",
+  "licence_url": "https://cosmicrays.oulu.fi/readme.html",
+  "attribution": "Oulu Cosmic Ray Station (cosmicrays.oulu.fi), Sodankylä Geophysical Observatory. Non-commercial use",
+  "access": "Open, no key. A web form that also gives CSV and JSON, and a web page may read the JSON. The map reads the newest values straight from the station.",
+  "period": "April 1964 to December 2026, every hour",
+  "measures": "How many particles a minute the station's neutron monitor counts, corrected for air pressure. Neutrons on the ground are pieces of the showers that cosmic particles make in the air.",
+  "found_how": "esaruoho asked for cosmic radiation as a layer. The world network's page (nmdb.eu) lists the Finnish station and points to its terms, which allow public non-commercial services when the station is named.",
+  "finding": "A storm from the Sun shields Finland: cosmic radiation falls for days after it, in 85 storms of 100. Lightning did not follow the radiation."
+}
