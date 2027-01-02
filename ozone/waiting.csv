@@ -1,0 +1,313 @@
+id,name,country_in_archive,lat,lon,first,last,days
+001,Leopoldville/Kinshasa,Democratic Republic of the Congo,-4.3,15.55,1958,1959,468
+002,Tamanrasset,Algeria,22.783,5.517,1957,2026,11496
+003,Almaty,Kazakhstan,43.14,76.56,1974,2022,12239
+005,Dikson Island,Russian Federation,73.5,80.23,1973,1991,1381
+006,Hawr al Habbaniyah / Ar Ramadi,Iraq,33.37,43.57,1957,1958,258
+007,Kagoshima,Japan,31.55,130.55,1958,2005,14468
+008,Kodaikanal,India,10.0,77.467,1957,2005,8870
+009,Mount Abu,India,24.6,72.717,1951,1982,6370
+010,New Delhi,India,28.63,77.175,1957,2026,21685
+011,Quetta,Pakistan,30.192,66.948,1957,2024,16500
+012,Sapporo,Japan,43.06,141.333,1958,2022,21205
+013,Srinagar,India,34.083,74.833,1957,1989,8192
+014,Tateno (Tsukuba),Japan,36.05,140.133,1957,2026,24494
+015,Torishima,Japan,30.48,140.3,1957,1965,1403
+016,Vladivostok,Russian Federation,43.12,131.9,1973,2023,12240
+018,Alert,Canada,82.451,-62.508,1957,2025,4964
+019,Bismarck (ND),United States of America,46.767,-100.75,1962,2022,17422
+020,Caribou (ME),United States of America,46.87,-68.01,1962,2025,12426
+021,Edmonton,Canada,53.548,-114.109,1957,2025,22703
+022,Green Bay (WI),United States of America,44.48,-88.13,1958,1975,4507
+023,Moosonee,Canada,51.27,-80.65,1957,1961,1354
+024,Resolute,Canada,74.705,-94.969,1957,2025,14291
+026,Aspendale,Australia,-38.03,145.1,1957,1982,9106
+027,Brisbane,Australia,-27.417,153.083,1957,2026,22924
+028,Dumont d'Urville,Antarctica,-66.663,140.003,1958,2026,13288
+029,Macquarie Island,Australia,-54.499,158.939,1957,2026,21033
+030,Minamitorishima,Japan,24.285,153.981,1958,2018,9441
+031,Mauna Loa (HI),United States of America,19.536,-155.576,1963,2025,17762
+032,Wellington,New Zealand,-41.28,174.68,1951,1970,2468
+033,Abastumani,Georgia,41.75,42.75,1973,1989,1768
+034,Århus,Denmark,56.17,10.2,1952,1988,10700
+035,Arosa,Switzerland,46.782,9.667,1926,2013,23046
+036,Camborne,United Kingdom of Great Britain and Northern Ireland,50.217,-5.317,1952,2003,8789
+037,Mt. Elbrus,Russian Federation,43.32,42.47,1957,1959,214
+038,Cagliari/Elmas,Italy,39.25,9.05,1954,1989,10300
+039,Eskdalemuir,United Kingdom of Great Britain and Northern Ireland,55.315,-3.206,1957,1963,1302
+040,Haute Provence,France,43.917,5.75,1957,2025,14256
+041,Jungfraujoch,Switzerland,46.547,7.985,1957,1958,9
+042,St. Petersburg,Russian Federation,59.967,30.3,1973,2025,15815
+043,Lerwick,United Kingdom of Great Britain and Northern Ireland,60.133,-1.183,1952,2026,19212
+044,Longyearbyen,Norway,78.217,15.567,1950,1993,3243
+045,Messina,Italy,38.2,15.55,1954,1999,7599
+046,Murchison Bay,Norway,80.0,18.0,1958,1958,70
+047,Napoli,Italy,40.85,15.25,1958,1971,3131
+048,Oxford,United Kingdom of Great Britain and Northern Ireland,51.75,-1.18,1924,1975,10383
+049,Paris-Montsouris,France,48.82,2.33,1957,1959,611
+050,Potsdam,Germany,52.35,13.067,1957,2003,12620
+051,Reykjavik,Iceland,64.133,-21.9,1952,2026,18722
+052,Tromsø,Norway,69.65,18.95,1957,1993,4082
+053,Uccle,Belgium,50.798,4.359,1952,2026,18385
+054,Uppsala,Sweden,59.85,17.52,1951,1966,3033
+055,Vigna di Valle,Italy,42.083,12.517,1954,1999,13171
+056,Weissenau,Germany,47.77,9.58,1957,1959,122
+057,Halley,Antarctica,-75.62,-26.18,1957,2026,13181
+058,Little America,Antarctica,-78.0,-162.0,1957,1958,152
+060,Dresden,Germany,51.12,13.674,1959,1959,196
+061,Bunia,Congo,1.5,30.22,1959,1960,269
+062,Port-aux-Français (Iles Kerguélen),France,-49.35,70.28,1959,2026,11944
+063,Fort Worth (TX),United States of America,32.83,-97.05,1959,1959,144
+064,Sterling/Washington (VA),United States of America,38.98,-77.48,1957,1967,2144
+065,Toronto,Canada,43.781,-79.468,1960,2025,21620
+066,Fort Collins (CO),United States of America,40.57,-105.07,1960,1965,1415
+067,Boulder ESRL HQ (CO),United States of America,39.991,-105.261,1966,2025,15638
+068,Belsk,Poland,51.84,20.79,1963,2026,20842
+069,Hallett,Antarctica,-72.32,170.22,1961,1963,399
+070,Mont Louis,France,42.5,2.13,1962,1979,5398
+071,Pretoria,South Africa,-25.733,28.183,1964,1990,1923
+072,Byrd,Antarctica,-80.03,-119.52,1962,1968,947
+073,Ahmadabad,India,23.017,72.65,1960,1996,4692
+074,Varanasi/Banaras,India,25.3,83.017,1957,2026,18013
+075,Dum Dum,India,22.65,88.45,1963,1973,2572
+076,Goose Bay,Canada,53.306,-60.363,1962,2025,20703
+077,Churchill,Canada,58.739,-94.074,1964,2025,17767
+079,Tallahassee (FL),United States of America,30.433,-84.333,1964,2004,6329
+080,Gan (Addu Atoll),Maldives,-0.68,73.15,1964,1975,2215
+081,Base King Baudoin,Antarctica,-70.43,24.32,1965,1966,429
+082,Lisboa,Portugal,38.776,-9.126,1960,2026,8149
+084,Darwin,Australia,-12.417,130.883,1966,2026,15447
+085,Irkutsk,Russian Federation,52.26,104.35,1974,2023,13933
+086,Feodosiya,Ukraine,44.55,35.12,1973,2025,7535
+087,Kiev,Ukraine,50.24,30.58,1973,1997,7270
+088,Mirny,Antarctica,-66.55,93.0,1960,1991,910
+089,Ny Ålesund,Norway,78.924,11.924,1966,2025,1892
+090,Ashgabat,Turkmenistan,37.967,58.317,1974,1992,4333
+091,Buenos Aires Observatorio,Argentina,-34.59,-58.484,1965,2026,15465
+092,Hobart,Australia,-42.817,147.5,1967,1992,7861
+093,Salisbury,Australia,-34.72,138.65,1961,1968,145
+094,Woomera,Australia,-30.95,136.52,1961,1961,6
+095,Taipei,Taiwan,25.02,121.48,1965,2026,9340
+096,Hradec Králové,Czech Republic,50.177,15.839,1961,2026,20423
+097,Magny-les-Hameaux,France,48.73,2.07,1955,1982,1263
+098,Val Joyeaux,France,48.49,2.02,1962,1977,1896
+099,Hohenpeissenberg,Germany,47.801,11.01,1967,2026,16142
+100,Budapest - Lorinc,Hungary,47.433,19.183,1967,2013,9556
+101,Syowa,Antarctica,-69.0,39.583,1961,2026,12386
+102,Bracknell,United Kingdom of Great Britain and Northern Ireland,51.38,-0.78,1967,1989,5406
+103,Albuquerque (NM),United States of America,35.04,-106.62,1963,1968,1491
+104,Bedford (LA),United States of America,42.45,-71.27,1963,1971,1554
+105,Fairbanks (AK),United States of America,64.82,-147.87,1965,2025,7035
+106,Nashville (TN),United States of America,36.25,-86.567,1962,2017,16080
+107,Wallops Island (VA),United States of America,37.94,-75.46,1967,2025,10530
+108,Canton Island,United States of America,-2.76,-171.7,1965,1965,54
+110,Huancayo,Peru,-12.15,-75.567,1964,1992,9082
+111,South Pole,Antarctica,-89.997,46.487,1963,2025,9390
+112,Bol'shaya Elan,Russian Federation,46.92,142.73,1974,2025,13250
+113,Dushanbe,Tajikistan,38.567,67.767,1973,1998,7770
+114,Heiss Island,Russian Federation,80.62,58.1,1974,2020,2118
+115,Samara,Russian Federation,53.25,50.45,1973,2023,11322
+116,Moscow,Russian Federation,55.75,37.367,1973,2025,11990
+117,Murmansk,Russian Federation,68.967,33.05,1973,2025,10484
+118,Nagaevo,Russian Federation,59.58,150.78,1975,2025,12437
+119,Odessa,Ukraine,46.26,30.46,1974,1998,5889
+120,Omsk,Russian Federation,54.93,73.4,1974,2025,15062
+121,Riga,Latvia,57.19,24.25,1973,1999,5864
+122,Yekaterinburg / Sverdlovsk,Russian Federation,56.8,60.63,1973,2024,13159
+123,Yakutsk,Russian Federation,62.08,129.75,1973,2025,12831
+124,Cerrillos,Mexico,19.48,-99.72,1969,1970,289
+125,Columb-Bechar,Algeria,31.63,-2.25,1961,1963,30
+127,Midland (TX),United States of America,31.93,-102.2,1963,1963,287
+128,Karaganda,Kazakhstan,49.48,73.09,1973,2015,10986
+129,Pechora,Russian Federation,65.2,57.167,1973,2025,13657
+130,Petropavlovsk-Kamchatskiy,Russian Federation,52.97,158.75,1973,2025,14221
+131,Puerto Montt,Chile,-41.45,-72.83,1964,1965,326
+132,Sofia,Bulgaria,42.817,23.383,1964,2001,4579
+133,Stanley (Falkland Islands),Falkland Islands (Malvinas),-51.7,-57.87,1963,1963,45
+142,Igarka,Russian Federation,67.47,86.57,1973,2024,5133
+143,Krasnoyarsk,Russian Federation,56.0,92.88,1973,2025,12385
+144,Markovo,Russian Federation,64.68,170.42,1973,2007,5061
+145,Olenek,Russian Federation,68.5,112.43,1976,2025,5613
+147,Semipalatinsk,Kazakhstan,50.25,80.18,1975,2023,9028
+148,Vitim,Russian Federation,59.45,112.58,1977,2025,9498
+150,Hanty Mansijsk,Russian Federation,60.97,69.07,1974,2023,5541
+152,Cairo,Egypt,30.083,31.283,1967,2022,17925
+153,Voronezh,Russian Federation,51.9,39.6,1975,2024,11833
+154,Santa Maria Island (Azores),Portugal,36.96,-25.17,1953,1956,1213
+155,White Sands (NM),United States of America,32.38,-106.48,1972,1982,2457
+158,Casablanca,Morocco,33.567,-7.2,1969,1997,3021
+159,Perth,Australia,-31.917,115.967,1984,2026,10463
+161,Hemsby,United Kingdom of Great Britain and Northern Ireland,52.683,1.683,1952,1955,938
+162,Aldergrove,United Kingdom of Great Britain and Northern Ireland,54.65,-6.217,1952,1957,1427
+164,Silver Hill (MD),United States of America,38.83,-76.95,1959,1959,156
+165,Oslo,Norway,59.9,10.733,1969,2025,11229
+174,Lindenberg,Germany,52.217,14.117,1992,2014,7679
+175,Nairobi,Kenya,-1.3,36.75,1984,2012,4294
+180,Invercargill,New Zealand,-46.43,168.35,1970,1987,4283
+182,Aral Sea,Kazakhstan,46.47,61.39,1974,1995,4786
+183,Atyray,Kazakhstan,47.03,51.85,1976,2023,9777
+184,Lvov,Ukraine,49.51,24.03,1974,1998,6462
+185,Tbilisi,Georgia,41.683,44.95,1975,1992,4178
+186,Tiksi,Russian Federation,71.586,128.919,1975,2025,4687
+187,Pune,India,18.533,73.85,1973,2010,10800
+188,Polish Research Ship,International Waters,12.5,63.8,1970,1970,7
+189,Hornsund (Svalbard),Norway,77.0,15.55,1970,1983,51
+190,Naha,Japan,26.2,127.683,1974,2022,16458
+191,Samoa (Cape Matatula),American Samoa,-14.247,-170.565,2004,2025,1582
+192,Mexico City,Mexico,19.317,-99.167,1974,2026,3510
+193,Cairns,Australia,-16.88,145.75,1975,1983,2630
+197,Biscarrosse / SMS,France,44.378,-1.231,1976,1983,2317
+199,Barrow (AK),United States of America,71.323,-156.611,1973,2025,4901
+200,Cachoeira-Paulista,Brazil,-23.5,-46.2,1974,2018,8020
+201,Sestola,Italy,44.217,10.767,1976,2026,13550
+204,St. Helena,"Saint Helena, Ascension and Tristan da Cunha",-15.93,-5.65,1977,1989,3814
+207,Mahé,Seychelles,-4.67,55.17,1975,2004,4667
+208,Xianghe,China,39.754,116.962,1979,2026,11937
+209,Kunming,China,25.03,102.213,1980,2014,6620
+211,King Edward Point (South Georgia),South Georgia and the South Sandwich Islands,-54.283,-36.494,1971,1982,3422
+213,El Arenosillo,Spain,37.104,-6.734,1976,2026,10056
+214,Singapore,Singapore,1.317,103.867,1979,2012,8402
+216,Bangna Bangkok,Thailand,13.67,100.62,1979,2026,15184
+217,Poker Flat (AK),United States of America,65.117,-147.483,1984,1992,895
+218,Manila,Philippines,14.65,121.05,1978,2026,8703
+219,Natal,Brazil,-6.0,-35.2,1978,2026,9813
+222,Maputo,Mozambique,-25.97,32.6,1979,1995,2701
+223,Nampula,Mozambique,-15.1,39.28,1981,1993,547
+226,Bucharest,Romania,44.511,26.078,1980,2026,9695
+232,Faraday-Vernadsky,Antarctica,-65.246,-64.257,1957,2026,18045
+233,Marambio,Antarctica,-64.24,-56.625,1987,2024,6400
+241,Saskatoon,Canada,52.11,-106.71,1988,2001,4074
+243,Brindisi,Italy,40.633,17.95,1982,1993,1961
+244,Fresno (CA),United States of America,36.767,-119.717,1983,1995,3782
+245,Aswan,Egypt,23.967,32.783,1984,2025,12405
+252,Seoul,Republic of Korea,37.567,126.95,1984,2026,12006
+253,Melbourne,Australia,-37.666,144.831,1983,2025,14836
+256,Lauder,New Zealand,-45.038,169.684,1987,2025,10461
+261,Thessaloniki,Greece,40.634,22.956,1982,2026,11897
+262,Sodankylä,Finland,67.364,26.63,1988,2026,13117
+265,Irene,South Africa,-25.91,28.217,1990,2026,8911
+267,Sondrestrom,Greenland,66.986,-50.946,1989,2026,6910
+268,Arrival Heights,Antarctica,-77.832,166.66,1988,2026,4376
+271,Arkhangel'sk,Russian Federation,64.58,40.5,1974,2023,10727
+272,Volgograd,Russian Federation,48.583,45.717,1976,1990,1402
+273,Kotelnyj Island,Russian Federation,76.0,137.87,1974,2025,2951
+274,Nikolayevsk-na-Amure,Russian Federation,53.15,140.7,1975,2023,7842
+275,Skovorodino,Russian Federation,54.0,123.97,1973,1978,1750
+276,Tura,Russian Federation,64.17,100.07,1974,2025,6447
+277,Cimljansk,Russian Federation,47.73,42.25,1974,2024,13798
+278,Chardzhev,Turkmenistan,39.667,63.6,1973,1992,5409
+279,Norrköping,Sweden,58.583,16.152,1988,2026,12793
+280,Novolazarevskaya-Forster,Antarctica,-70.77,11.87,1988,1989,229
+281,Vostok,Antarctica,-78.27,106.51,1988,1989,200
+282,Kislovodsk,Russian Federation,43.73,42.66,1989,2020,8033
+284,Vindeln,Sweden,64.233,19.767,1991,2026,8334
+285,Kaliakra,Bulgaria,43.367,28.467,1988,1991,703
+286,Primorsko,Bulgaria,41.267,27.75,1988,1991,805
+287,Funchal (Madeira),Portugal,32.65,-16.883,1989,2002,3992
+288,Penhas Douradas,Portugal,40.417,-7.55,1994,1999,374
+290,Saturna Island,Canada,48.775,-123.128,1990,2025,10490
+291,Asquith,Canada,52.14,-107.06,1988,1992,984
+293,Athens,Greece,37.98,23.73,1989,2026,6471
+295,Mt. Waliguan,China,36.287,100.896,1993,2022,6775
+296,London (Ontario),Canada,43.01,-81.27,1991,1992,360
+298,Halab/Aleppo,Syrian Arab Republic,36.14,37.1,1991,2008,2155
+300,Izaña (Tenerife),Spain,28.309,-16.499,1991,2026,10812
+301,Ispra,Italy,45.803,8.627,1992,2005,4098
+302,Barentsburg,Russian Federation,78.04,14.15,2019,2022,508
+304,Gonghe,China,36.27,100.62,1991,1993,503
+305,Rome University,Italy,41.9,12.52,1992,2023,9216
+306,Chenggong,Taiwan,23.1,121.37,1991,2021,6092
+307,Obninsk,Russian Federation,55.099,36.607,1996,2016,3841
+308,Madrid,Spain,40.45,-3.72,1991,2026,10663
+309,Copenhagen,Denmark,55.716,12.561,2021,2026,769
+311,La Habana,Cuba,23.15,-82.35,1982,2015,4470
+312,Kaunas,Lithuania,54.884,23.836,1993,2026,10900
+314,Belgrano II,Antarctica,-77.877,-34.627,1992,2025,4819
+315,Eureka,Canada,79.989,-85.938,2001,2025,4409
+316,De Bilt,Netherlands,52.1,5.183,1994,2025,11376
+317,Lagos,Nigeria,6.6,3.3,1993,2011,2326
+318,Valentia,Ireland,51.938,-10.248,1993,2026,11413
+319,Montreal,Canada,45.483,-73.6,1993,2001,2403
+320,Winnipeg,Canada,49.9,-97.233,1992,2002,3323
+321,Halifax,Canada,44.733,-63.2,1992,2003,3140
+322,Petaling Jaya,Malaysia,3.1,101.65,1992,2026,9613
+324,Scott Base,Italy,-77.85,166.766,1992,1994,152
+325,Linan,China,30.18,119.44,1993,2022,4097
+326,Longfengshan,China,44.73,127.6,1993,2022,7760
+327,Angra de Heroismo (Açores),Portugal,38.667,-27.217,1992,1997,359
+330,Hanoi,Viet Nam,21.2,105.8,1993,2026,8286
+331,Poprad-Ganovce,Slovakia,49.03,20.32,1993,2026,12039
+332,Pohang,Republic of Korea,36.033,129.383,1994,2016,6669
+336,Esfahan,"Iran, Islamic Republic of",32.48,51.43,1998,2011,3638
+338,Bratt's Lake,Canada,50.202,-104.711,1994,2005,3118
+339,Ushuaia,Argentina,-54.848,-68.311,1994,2026,9925
+340,Springbok,South Africa,-29.667,17.9,1995,2026,8714
+341,Hanford (CA),United States of America,36.32,-119.63,1995,2025,8525
+342,Comodoro Rivadavia Aero,Argentina,-45.783,-67.5,1995,2026,10040
+343,Salto Grande,Uruguay,-31.439,-57.981,1996,2025,4864
+345,Songkhla,Thailand,7.184,100.605,1997,2015,1523
+346,Murcia,Spain,38.0,-1.17,1995,2025,9800
+347,Issyk-Kul,Kyrgyzstan,42.617,76.983,1986,2008,4570
+348,Ankara,Turkey,39.95,32.883,2006,2015,3230
+349,Lhasa,China,29.4,91.03,1998,2016,1880
+350,Tahkuse,Estonia,58.52,24.92,1995,1998,554
+351,Artigas,Uruguay,-62.18,-58.9,1998,2014,1093
+352,Manchester,United Kingdom of Great Britain and Northern Ireland,53.47,-2.23,2000,2026,8292
+353,Reading,United Kingdom of Great Britain and Northern Ireland,51.44,-0.94,2002,2026,8240
+354,Minsk,Belarus,53.833,27.469,1997,2005,1297
+376,Marsa Matrûh,Egypt,31.33,27.22,1998,2026,7604
+394,Broadmeadows,Australia,-37.69,144.947,2004,2026,2538
+397,Abu Dhabi,United Arab Emirates,24.45,54.32,2017,2017,210
+398,Hong Kong University,"Hong Kong, China",22.267,114.2,2000,2001,29
+399,Tierra del Fuego,Argentina,-54.82,-68.32,1994,1998,761
+400,Maitri,Antarctica,-70.46,11.45,1999,2006,753
+401,Santa Cruz (Tenerife),Spain,28.473,-16.247,2013,2025,3577
+404,Jokioinen,Finland,60.82,23.5,1999,2001,361
+405,La Coruña,Spain,43.332,-8.47,1999,2025,8008
+406,Scoresbysund,Greenland,70.484,-21.951,1993,2026,7943
+407,Zhigansk,Russian Federation,66.793,123.351,1993,2013,4946
+409,Hurghada,Egypt,27.417,33.75,2001,2023,6894
+410,Amberd,Armenia,40.383,44.25,2000,2026,4819
+411,Zaragoza,Spain,41.628,-0.912,2000,2025,7710
+412,Diekirch,Luxembourg,49.87,6.17,2001,2024,3650
+419,Bordeaux,France,44.84,-0.53,1985,2003,1063
+426,San Julian Aero,Argentina,-49.303,-67.822,1998,2000,393
+427,Doctor Sobral,Antarctica,-81.07,-40.5,2000,2000,51
+429,Marcapomacocha,Peru,-11.4,-76.333,2000,2025,5437
+435,Paramaribo,Suriname,5.81,-55.21,1999,2025,8098
+436,La Réunion,France,-21.08,55.384,1993,2026,8776
+442,Pilar Observatorio,Argentina,-31.401,-63.529,1998,2002,1236
+446,Bauru,Brazil,-22.347,-49.027,1995,2020,8237
+447,Goddard (MD),United States of America,38.99,-76.83,2000,2010,2796
+449,Academy of Athens,Greece,37.992,23.78,2003,2026,7110
+452,Sainshand,Mongolia,45.0,110.0,1988,1999,1634
+453,Dombas,Norway,62.1,9.1,1940,1946,1409
+454,San Martin,Antarctica,-68.13,-67.1,2002,2011,1896
+455,Chisinau,Republic of Moldova,47.001,28.816,2003,2021,4842
+456,Egbert,Canada,44.231,-79.784,2018,2021,723
+464,University of Tehran,"Iran, Islamic Republic of",35.445,51.23,1994,2024,4407
+467,Maun,Botswana,-19.976,23.427,2003,2007,872
+468,Hok Tsui / Cape d Aguilar,"Hong Kong, China",22.21,114.258,2003,2010,2359
+473,Punta Arenas,Chile,-53.14,-70.88,2002,2023,6572
+474,Lannemezan,France,43.128,0.367,2004,2017,718
+475,Ciater / Bandung,Indonesia,-6.4,107.4,2006,2018,2333
+476,Andoya,Norway,69.278,16.009,2000,2025,3477
+478,Zhong Shan,Antarctica,-69.37,76.37,1993,2026,7280
+479,Aosta,Italy,45.742,7.357,2007,2024,5602
+481,Tomsk,Russian Federation,56.5,85.1,2003,2023,3127
+492,"Concordia, Dôme C",Antarctica,-75.1,123.3,2007,2026,4455
+493,Rio Gallegos,Argentina,-51.601,-69.319,2008,2026,6533
+497,Tarawa,Kiribati,1.4,172.9,1992,1999,1615
+498,Kyiv-Goloseyev,Ukraine,50.364,30.497,2010,2025,4200
+499,Princess Elisabeth station,Antarctica,-71.95,23.35,2011,2026,1011
+501,Davos,Switzerland,46.813,9.844,2007,2025,5754
+512,University Of Toronto,Canada,43.66,-79.4,2007,2012,1698
+513,La Quiaca,Argentina,-22.1,-65.6,2015,2026,2956
+514,Aberystwyth,United Kingdom of Great Britain and Northern Ireland,52.0,-4.0,2016,2019,1088
+515,Jeju Gosan,Republic of Korea,33.18,126.12,2011,2021,3000
+516,Anmyeon-do,Republic of Korea,36.538,126.33,2013,2025,3215
+533,King Sejong,Republic of Korea,-62.22,-58.78,1998,2020,3342
+536,Gosan,Republic of Korea,33.294,126.163,2009,2025,3923
+543,Sapporo Hokkaido University,Japan,43.073,141.346,2022,2026,1366
+544,Makerere University,Uganda,0.337,32.566,2025,2026,229
+548,Versuchsfeld Weissfluhjoch,Switzerland,46.829,9.809,2025,2025,124

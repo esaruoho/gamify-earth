@@ -195,10 +195,24 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /AIR -->
 
+## The ozone layer
+**[Open the ozone map](https://esaruoho.github.io/gamify-earth/#OZONE)**: the whole Earth as NASA's satellite sees it. Tap anywhere to read how thick it is. Finland is measured since 1990: **[whether it is healing there is not settled, but it clearly follows the weather](ozone/FI/test.md)**. **[312 stations](ozone/waiting.csv) in more than 80 countries are waiting for a player**, in one open file: [how to play](OZONE.md).
+
+<!-- OZONE -->
+**1 of 239 countries and territories are measured.**
+
+| Player | Agent | Countries | Points |
+|---|---|---|---|
+| esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
+<!-- /OZONE -->
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
 [What the satellites say](sky/README.md): over land lightning peaks between 3 and 5 in the afternoon, and over the sea it hardly cares about the hour. Seven eclipses of the Sun showed no clear change, but that test was too weak to settle it.
+
+## What are these things called?
+Forbush decrease, Carnegie curve, Heaviside layer, Schumann resonances: [the names, in plain words](NAMES.md), and where each one shows on the map.
 
 ## Next steps
 The same Earth, one measurement at a time.
@@ -220,6 +234,7 @@ The same Earth, one measurement at a time.
 - [x] **Magnetic field:** where a compass points anywhere on Earth, and what moves it, with Finland measured
 - [x] **Cosmic radiation:** what reaches the ground from space, live, with Finland measured
 - [x] **Air quality:** smoke, dust, car exhaust and ozone, live, with Finland measured
+- [x] **The ozone layer:** the whole Earth from space, with Finland measured
 - [x] **Snow and ice:** the whole world from space, and live stations, with Finland measured
 - [ ] **2. Lightning and water veins:** in 1933 the Finnish engineer P. O. Sulin wrote that lightning strikes again and again where underground water veins cross. A first, rough test found [no more lightning near 48,101 springs](groundwater/FI/lightning/test.md), but a vein is metres wide and our strikes are placed to within 200 metres. Sharper strikes from NASA in Florida [come back to tall towers, but to no spot on open ground that holds up](countries/US/repeat/test.md). Next: exact strike points, such as struck trees and poles, or a network that places strikes to within tens of metres
 

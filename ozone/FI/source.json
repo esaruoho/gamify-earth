@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "World Ozone and Ultraviolet Radiation Data Centre: total ozone, daily, Sodankylä (station 262, Finnish Meteorological Institute). NASA OMI/Aura overpass values for Jokioinen, Helsinki and Sodankylä",
+  "url": "https://woudc.org/archive/Summaries/TotalOzone/Daily_Summary/",
+  "licence": "WMO GAW data policy: free for scientific, educational and policy use, with credit. NASA: open",
+  "licence_url": "https://woudc.org/en/data/data-use-policy",
+  "attribution": "WOUDC (doi 10.14287/10000004) and the Finnish Meteorological Institute; NASA Aura/OMI, AVDC; processed",
+  "access": "Open, no key. One zip of 12 MB holds the whole world: o3tot.zip. NASA's files: https://avdc.gsfc.nasa.gov/pub/data/satellite/Aura/OMI/V03/L2OVP/OMTO3/",
+  "period": "February 1990 to December 2026, every day it could be measured",
+  "measures": "The whole column of ozone above the place, Dobson units. 300 units would be a 3 mm layer at ground level.",
+  "found_how": "esaruoho asked for the ozone layer. WOUDC keeps the world's ground measurements. It lists two Finnish stations with values: Sodankylä, and Jokioinen for 1999-2001.",
+  "finding": "Not settled: the instrument on the ground says the ozone layer over Sodankylä grows 1.4 % thicker in ten years, but the satellite sees less than half of that. It does follow the weather: under high pressure the layer is thinner."
+}
