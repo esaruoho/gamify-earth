@@ -1,0 +1,4 @@
+id,name,lat,lon,how,first,last,nights,meteors,most,most_night
+FINEXCAM,Kuusankoski,60.9,26.7,"camera, Ilkka Yrjölä, one video camera",2003-12-05,2018-12-25,2086,40356,362,2009-12-13
+ILKKA,"Kuusankoski, older camera",60.9,26.7,"camera, Ilkka Yrjölä, one sharper camera with a narrow view",1999-12-14,2003-12-12,184,2623,90,2003-10-18
+GMN,Global Meteor Network,61.5,23.5,"network, nine Finnish cameras and one Russian; paths over Finland seen by two or more",2022-10-23,2026-12-08,294,1115,29,2026-11-04

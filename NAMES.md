@@ -15,5 +15,7 @@ The Earth's rhythms have names, mostly after the people who found them. These ar
 | **Solar quiet variation (Sq)** | On a calm day sunlight drives currents high up, and they turn the compass a little. The Moon's tide does the same, far more weakly. | [Magnetic field](https://esaruoho.github.io/gamify-earth/#MAGNETIC), [our test](magnetic/FI/test.md) |
 | **Kp index** | How restless the Earth's magnetic field is, from 0 to 9. From 5 up it is a storm. | [Aurora](https://esaruoho.github.io/gamify-earth/#AURORA) |
 | **Postglacial rebound** | Land pressed down by the ice of the Ice Age is still rising. | [Sea level](https://esaruoho.github.io/gamify-earth/#SEALEVEL), [our test](sealevel/FI/test.md) |
+| **Meteor shower** | The Earth crosses the trail of a comet, and for some nights many meteors seem to come from one point in the sky. Named after the stars there: Perseids, Geminids. | [Meteors](https://esaruoho.github.io/gamify-earth/#METEORS) |
+| **Sporadic meteor** | A meteor that belongs to no shower. About two of three are like that. | [Meteors](https://esaruoho.github.io/gamify-earth/#METEORS), [our test](meteors/FI/test.md) |
 
 Missing one? Open an issue.

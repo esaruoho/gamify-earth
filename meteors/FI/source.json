@@ -1,0 +1,13 @@
+{
+  "country": "FI",
+  "source": "Video Meteor Database of the International Meteor Organization (IMO Video Meteor Network): Ilkka Yrjölä's cameras FINEXCAM and ILKKA, Kuusankoski. Global Meteor Network: paths of meteors over Finland",
+  "url": "https://www.imonet.org/database.html",
+  "licence": "IMO network: free without restriction for everyone who studies meteor showers, name the database. Global Meteor Network: CC BY 4.0",
+  "licence_url": "https://www.imonet.org/",
+  "attribution": "IMO Video Meteor Database, Ilkka Yrjölä; Global Meteor Network (Vida et al. 2020, 2021), CC BY 4.0; processed",
+  "access": "Open, no key. IMO: dBase files at http://www.imonet.org/download/data/all/. Global Meteor Network: read with its permission; the finished country files are on this project's release page",
+  "period": "December 1999 to December 2018, one camera at a time; paths October 2022 to December 2026",
+  "measures": "Single meteors: the moment, the shower, the brightness; and from two or more cameras together the speed, the height and the path over the ground.",
+  "found_how": "esaruoho wanted meteors on the map and asked the Global Meteor Network, and Denis Vida said yes. Its paths over Finland begin in 2022. The older IMO network's camera list shows two Finnish cameras, run by Ilkka Yrjölä.",
+  "finding": "Look up after midnight and in autumn: the small hours bring 1.7 times as many meteors as the evening, and September and October 1.8 times as many as March and April. They did not bring rain that we could see."
+}

@@ -1,0 +1,1030 @@
+code,name
+AAA,April alpha Antliids
+AAC,April alpha Capricornids
+AAH,August alpha Herculids
+AAL,April alpha Librids
+AAN,alpha Antliids
+AAQ,Alpha Aquariids
+ABA,August beta Aquariids
+ABC,August beta Capricornids
+ABH,April beta Herculids
+ABO,alpha Bootids
+ABS,April beta Sextantids
+ACA,alpha Canis Majorids
+ACB,alpha Coronae Borealids
+ACC,alpha Cancrids
+ACD,August Caelids
+ACE,alpha Centaurids
+ACI,alpha Circinids
+ACL,alpha Camelopardalids
+ACM,Daytime alpha Canis Majorids
+ACN,alpha Carinids
+ACO,April alpha Comae Berenicids
+ACP,alpha Cepheids
+ACR,alpha Crucids
+ACT,August Cetids
+ACU,April theta Centaurids
+ACV,alpha Corvids
+ACZ,zeta1 Cancrids
+ADC,August delta Capricornids
+ADL,delta Librids
+ADR,alpha Draconids
+ADS,June Aquariids
+AED,April epsilon Delphinids
+AET,August eta Taurids
+AFO,alpha Fornacids
+AGA,August gamma Camelopardalids
+AGC,August gamma Cepheids
+AGE,alpha Geminids
+AGP,August gamma Pegasids
+AHE,April 102 Herculids
+AHY,alpha Hydrids
+AIC,August iota Cetids
+AKC,April kappa Cygnids
+ALA,alpha Lacertids
+ALL,alpha Leonid Complex
+ALN,August Lyncids
+ALO,April lambda Ophiuchids
+ALY,alpha Lyncids
+AMD,August mu Draconids
+AMO,alpha Monocerotids
+AMP,August mu Perseids
+ANA,August nu Aquariids
+AND,Andromedids
+ANE,August nu Eridanids
+ANP,August nu Perseids
+ANT,August nu Taurids
+AOA,August omicron Aquariids
+AOC,August omicron Cetids
+AOE,August omicron Eridanids
+AOR,September alpha Orionids
+APA,August psi Aurigids
+APC,April phi Capricornids
+APE,alpha Perseids
+APG,alpha Pegasids
+APH,alpha Phoenicids
+API,alpha Pictorids
+APO,Apodids
+APP,August psi Pegasids
+APS,Daytime April Piscids
+APX,alpha Pyxidids
+APY,January alpha Pyxidids
+AQI,Aquilids
+ARC,April rho Cygnids
+ARD,Arids
+ARI,Daytime Arietids
+ASC,alpha Scorpiids
+ASG,alpha Sagittariids
+ASP,August 78 Pegasids
+AST,alpha Sculptorids
+ASX,alpha Sextantids
+ATA,August theta Aquilids
+ATD,August tau Draconids
+ATH,April 21 Herculids
+ATI,alpha Taurids
+ATR,alpha Triangulids
+ATS,A2 Taurids
+ATU,A1 Taurids
+ATV,April theta Virginids
+AUA,August Aquariids
+AUD,August Draconids
+AUM,alpha Ursae Majorids
+AUP,August Piscids
+AUR,Aurigids
+AUS,August upsilon Sagittariids
+AVB,alpha Virginids
+AXC,August xi Cassiopeiids
+AZC,April zeta Cygnids
+BAD,beta Aquilids
+BAQ,beta Aquariids
+BAR,beta Arietids
+BAU,beta Aurigids
+BBO,beta Bootids
+BCA,beta Cassiopeiids
+BCB,Bootid Coronae Borealid Complex
+BCD,beta Cancrids
+BCE,beta Cepheids
+BCF,5 Comae Berenicids
+BCM,beta Camelopardalids
+BCN,Daytime beta Cancrids
+BCO,beta Comae Berenicids
+BCP,beta Capricornids
+BCR,beta Craterids
+BCS,beta Centaurids
+BCT,13 Comae Berenicids
+BCY,beta Cygnids
+BEC,beta Carinids
+BEL,beta Leonids
+BEQ,beta Equuleids
+BHD,beta Hydrids
+BHE,beta Herculids
+BHY,beta Hydrusids
+BIN,beta Indids
+BMO,beta Monocerotids
+BOT,37 Comae Berenicids
+BPE,beta Perseids
+BPG,beta Pegasids
+BPI,August Beta Piscids
+BPX,beta Pyxidids
+BRC,beta Gruids
+BSX,beta Sextantids
+BTA,Daytime beta Taurids
+BTC,beta2 Cygnids
+BTR,beta Triangulids
+BTU,beta Tucanids
+BUM,beta Ursae Majorids
+CAE,Caelids
+CAM,Camelopardalids
+CAN,c Andromedids
+CAP,alpha Capricornids
+CAQ,chi Aquilids
+CAR,Carinid Complex
+CAU,beta Coronae Australids
+CCA,chi Capricornids
+CCR,chi Cancrids
+CCY,chi Cygnids
+CEP,May beta Cepheids
+CET,pi Cetids
+CHA,chi Andromedids
+CHP,chi Pegasids
+CLI,chi Librids
+CMI,December Canis Minorids
+COH,chi1 Hydrids
+COL,Columbids
+COM,Comae Berenicids
+COR,Corvids
+CPH,chi Phoenicids
+CRN,A Carinids
+CTA,chi Taurids
+CTS,September tau Cetids
+CUA,chi Aurigids
+CUR,xi Ursae Majorids
+CVD,January Canum Venaticids
+CVE,c Velids
+CVI,chi Virginids
+CVN,Canum Venaticids
+CVT,February Canum Venaticids
+DAB,December alpha Bootids
+DAC,Daytime April Cetids
+DAD,December alpha Draconids
+DAL,delta Aquilids
+DAN,December alpha Antliids
+DAQ,delta Aquariid Complex
+DAR,December alpha Aurigids
+DAS,December alpha Sextantids
+DAT,delta Arietids
+DAU,October delta Aurigids
+DBA,Daytime beta Andromedids
+DCC,December delta Cancrids
+DCD,delta Cepheids
+DCE,Daytime omega Cetid Complex
+DCH,delta Chamaeleontids
+DCL,December Leonids
+DCM,December Canis Majorids
+DCN,delta1 Canis Minorids
+DCO,delta Corvids
+DCP,Daytime chi Piscids
+DCQ,Daytime c Aquariids
+DCR,Daytime Craterids
+DCS,Daytime Capricornids Sagittariids
+DCT,delta Cetids
+DCY,delta Cygnids
+DDC,Daytime delta Scorpiids
+DDL,December delta Leonids
+DDO,delta Doradids
+DDT,Daytime delta Triangulids
+DEA,Daytime epsilon Arietids
+DEC,December epsilon Craterids
+DED,December epsilon Eridanids
+DEG,December epsilon Geminids
+DEL,December Lyncids
+DEQ,Daytime epsilon Aquariids
+DES,delta Sextantids
+DEV,December epsilon Virginids
+DEX,December Sextantids
+DFV,Daytime psi Virginids
+DGE,December delta Eridanids
+DGR,delta Gruids
+DHE,delta Herculids
+DHO,delta Horologiids
+DHY,December Hydrids
+DIU,December iota Ursae Majorids
+DKD,December kappa Draconids
+DLI,mu Virginids
+DLM,December Leonis Minorids
+DLT,Daytime lambda Taurids
+DMA,Daytime May Arietid Complex
+DMC,Daytime mu Cancrids
+DMD,December mu Draconids
+DME,delta Mensids
+DMH,December mu Hydrids
+DMI,delta Microscopiids
+DMO,Daytime Monocerotids
+DMT,December mu Taurids
+DNA,Northern December delta Arietids
+DNO,delta Normids
+DOH,December omega Hydrids
+DOR,alpha Doradids
+DOU,December omega Ursae Majorids
+DPA,delta Pavonids
+DPC,December phi Cassiopeiids
+DPE,delta Perseids
+DPI,delta Piscids
+DPL,Daytime pi Leonids
+DPU,December psi Ursae Majorids
+DPV,December psi Velids
+DRA,October Draconids
+DRG,December rho Geminids
+DRP,December rho Puppids
+DRV,December rho Virginids
+DSA,Southern December delta Arietids
+DSE,delta Serpentids
+DSG,delta Sagittariids
+DSV,December sigma Virginids
+DSX,Daytime Sextantids
+DTA,December theta Aurigids
+DTH,December theta Hydrids
+DTP,December theta Pyxidids
+DTR,Daytime Triangulids
+DUM,delta Ursae Minorids
+DVE,delta Velids
+DXC,Daytime chi Capricornids
+DXL,Daytime chi Leonids
+DZB,December zeta Bootids
+DZC,December zeta Cygnids
+DZT,December zeta Taurids
+EAN,eta Andromedids
+EAU,epsilon Aquilids
+ECA,epsilon Carinids
+ECB,epsilon Coronae Borealids
+ECM,eta Canis Majorids
+ECO,epsilon Columbids
+ECR,eta Carinids
+ECV,eta Corvids
+EDR,epsilon Draconids
+EER,epsilon Eridanids
+EGE,epsilon Geminids
+EGR,epsilon Gruids
+EHY,eta Hydrids
+EIV,80 Virginids
+ELY,eta Lyrids
+EMA,epsilon Canis Majorids
+EMC,epsilon Microscopiids
+EMI,eta Canis Minorids
+EMO,epsilon Monocerotids
+EOC,eta1 Coronae Australids
+EOP,eta Ophiuchids
+EOR,eta Orionids
+EPC,October epsilon Piscids
+EPG,epsilon Pegasids
+EPO,epsilon Ophiuchids
+EPP,epsilon Pavonids
+EPR,epsilon Perseids
+EPS,epsilon Scorpiids
+EPU,epsilon Ursae Minorids
+EPV,epsilon Virginids
+EPX,epsilon Sextantids
+EQA,epsilon Aquariids
+ERI,eta Eridanids
+ESC,eta Sculptorids
+ESE,eta Serpentids
+ESL,87 Leonids
+ESU,eta Scutids
+ESV,87 Virginids
+ETA,eta Aquariids
+ETC,eta2 Coronae Australids
+ETD,eta Draconids
+ETM,eta Microscopiids
+ETP,eta Pegasids
+ETR,epsilon Triangulids
+ETT,eta Taurids
+EUM,epsilon Ursae Majorids
+EVE,e Velids
+EVI,eta Virginids
+EVO,eta Volantids
+FAC,February alpha Corvids
+FAN,49 Andromedids
+FAO,February alpha Orionids
+FAQ,15 Aquariids
+FAR,14 Aurigids
+FAU,43 Aurigids
+FBC,February beta Comae Berenicids
+FBH,February beta Herculids
+FBI,January 15 Bootids
+FBO,15 Bootids
+FCA,50 Cancrids
+FCB,February Comae Berenicids
+FCD,49 Cetids
+FCE,56 Cetids
+FCL,43 Camelopardalids
+FCM,February Canis Majorids
+FCR,15 Cancrids
+FCV,14 Canum Venaticids
+FDC,February delta Cygnids
+FDE,14 Delphinids
+FDR,53 Draconids
+FED,February eta Draconids
+FEV,February epsilon Virginids
+FFA,55 Arietids
+FFD,45 Draconids
+FFH,44 Hydrids
+FFL,55 Leonids
+FGV,February gamma Virginids
+FHE,f Herculids
+FHL,February Herculids
+FHR,52 Herculids
+FHY,February Hydrids
+FLE,15 Leonids
+FLM,43 Leonis Minorids
+FLN,51 Leonids
+FLO,February Leonids
+FLY,15 Lyncids
+FMV,February mu Virginids
+FNC,59 Cygnids
+FNP,59 Perseids
+FOA,51 Andromedids
+FOB,40 Comae Berenicids
+FOD,14 Orionids
+FOP,f Ophiuchids
+FOR,Fornacids
+FOS,58 Ophiuchids
+FPB,February phi Bootids
+FPE,52 Pegasids
+FPI,58 Piscids
+FPL,February pi Leonids
+FSA,47 Andromedids
+FSL,February sigma Leonids
+FSO,47 Ophiuchids
+FTA,omega Taurids
+FTC,43 Cassiopeiids
+FTD,42 Draconids
+FTR,f Taurids
+FUM,59 Ursae Majorids
+FVI,41 Virginids
+GAC,October gamma Cepheids
+GAD,gamma Draconids
+GAE,September gamma Eridanids
+GAG,gamma Geminids
+GAQ,gamma Aquilids
+GBO,gamma Bootids
+GCA,gamma Camelopardalids
+GCE,Cepheids Cassiopeiids
+GCM,gamma Canis Majorids
+GCP,gamma Cepheids
+GCR,gamma Crucids
+GDE,gamma Delphinids
+GDO,gamma Doradids
+GDR,July gamma Draconids
+GEM,Geminids
+GER,gamma Eridanids
+GGR,gamma Gruids
+GLE,Daytime gamma Leonids
+GLI,gamma Librids
+GLU,gamma Lupids
+GLY,gamma Lyrids
+GMA,gamma Ursae Majorids
+GNO,gamma Normids
+GPA,gamma Piscis Austrinids
+GPG,gamma Pegasids
+GPS,gamma Piscids
+GPU,October gamma Puppids
+GSA,September gamma Sagittariids
+GSC,gamma Sculptorids
+GSE,gamma Sextantids
+GSG,gamma Sagittariids
+GTA,gamma Taurids
+GTI,gamma Triangulids
+GUM,gamma Ursae Minorids
+GVE,gamma Velids
+GVI,Daytime gamma Virginids
+GVR,gamma Virginid Complex
+HNJ,June 9 Herculids
+HTV,110 Virginids
+HVI,h Virginids
+HYD,sigma Hydrids
+IAD,iota Arids
+IAN,iota Antliids
+IAQ,iota Aquariid Complex
+IAR,November iota Aurigids
+ICA,iota Cassiopeiids
+ICE,iota Cetids
+ICN,iota Centaurids
+ICS,October iota Cassiopeiids
+ICT,iota Craterids
+ICY,iota Cygnids
+IFO,iota2 Fornacids
+IFR,iota1 Fornacids
+IHD,iota Hydrusids
+IHR,July iota Hydrusids
+ILI,iota1 Librids
+ILU,iota Lupids
+IOA,iota Arietids
+IOD,iota Draconids
+IOL,iota Leonids
+ISC,iota Sculptorids
+ISR,iota Serpentids
+IUM,iota Ursae Majorids
+IVI,Daytime iota Virginids
+IVO,iota Volantids
+JAC,July alpha Camelopardalids
+JAD,July Andromedids
+JAQ,June Aquilid Complex
+JAS,January psi Scorpiids
+JAU,January alpha Ursae Majorids
+JBC,January beta Craterids
+JBH,January beta Hydrids
+JBO,June Bootids
+JBP,July beta Pegasids
+JCD,June Cetids
+JCE,July Centaurids
+JCO,January Comae Berenicids
+JCT,July Cetids
+JDP,June delta Pavonids
+JEA,June epsilon Arietids
+JEC,June epsilon Cygnids
+JED,January eta Draconids
+JEG,June epsilon Gruids
+JEO,June epsilon Ophiuchids
+JEP,June eta Pegasids
+JER,June eta Eridanids
+JES,June epsilon Serpentids
+JGC,January gamma Camelopardalids
+JGD,January gamma Delphinids
+JGP,July gamma Pegasids
+JGS,July delta Sagittariids
+JHY,January Hydrids
+JID,January iota Draconids
+JIP,June iota Pegasids
+JKL,January kappa Leonids
+JKV,July kappa Velids
+JLC,July lambda Capricornids
+JLE,January Leonids
+JLG,January lambda Geminids
+JLL,January lambda Leonids
+JLY,June Lyrids
+JMC,June mu Cassiopeiids
+JMD,June mu Draconids
+JMH,January mu Hydrids
+JMP,June mu Pegasids
+JMV,January mu Velids
+JNH,January nu Hydrids
+JNO,January nu Orionids
+JOM,July omega Piscids
+JOP,July omicron Pavonids
+JOS,January omega Serpentids
+JPE,July Pegasids
+JPG,July eta Pegasids
+JPS,June beta Pegasids
+JPV,January phi Virginids
+JRC,June rho Cygnids
+JRD,June rho Draconids
+JRH,July rho Herculids
+JSC,Daytime Scutids
+JSG,June 66 Pegasids
+JSP,July 77 Pegasids
+JTL,January theta Leonids
+JTP,June theta Piscids
+JTR,July Taurids
+JTS,June theta Serpentids
+JTT,June theta2 Sagittariids
+JXA,July xi Arietids
+JXS,June xi1 Sagittariids
+JZA,January zeta Aurigids
+JZB,January zeta Bootids
+JZD,January zeta Draconids
+JZL,January zeta Leonids
+KAP,kappa Perseids
+KAQ,kappa Aquariids
+KAU,kappa Aurigids
+KCA,kappa Cancrids
+KCE,kappa Cepheids
+KCG,kappa Cygnids
+KCR,kappa Craterids
+KCT,kappa Cetids
+KDP,kappa Delphinids
+KDR,kappa Draconids
+KHY,kappa Hydrids
+KLE,Daytime kappa Leonids
+KLI,Daytime kappa Librids
+KLY,kappa Lyrids
+KOR,kappa Orionids
+KPA,kappa Pavonids
+KPC,kappa Cassiopeiids
+KSE,kappa Serpentids
+KUM,kappa Ursae Majorids
+KVE,kappa Velids
+KVI,kappa Virginids
+LAD,December alpha Lyncids
+LAL,lambda Leonids
+LAP,lambda Piscids
+LAQ,lambda Aquariids
+LAR,lambda Arietids
+LAU,lambda Aurigids
+LAV,December lambda Velids
+LBO,lambda Bootids
+LCA,lambda Caelids
+LCE,lambda Centaurids
+LCM,lambda Canis Majorids
+LCP,lambda Capricornids
+LCT,lambda Cetids
+LCY,lambda Cygnids
+LDM,May delta Librids
+LDR,lambda Draconids
+LEO,Leonids
+LEP,Leporids
+LGM,lambda Geminids
+LLY,lambda Lyrids
+LMI,Leonis Minorids
+LOP,lambda Ophiuchids
+LPE,Daytime lambda Pegasids
+LSA,lambda Sagittariids
+LTA,lambda Taurids
+LTM,10 Leonis Minorids
+LUM,lambda Ursae Majorids
+LVI,lambda Virginids
+LVL,lambda Velids
+LYR,April Lyrids
+MAC,May alpha Comae Berenicids
+MAL,May Lacertids
+MAR,mu Arietids
+MBA,May beta Aquariids
+MBC,May beta Capricornids
+MBE,March beta Equuleids
+MCA,March Cassiopeiids
+MCB,beta Canis Majorids
+MCD,mu Cetids
+MCE,mu Cepheids
+MCN,March Centaurids
+MCY,mu Cygnids
+MDL,May delta Leonids
+MDR,mu Draconids
+MED,May epsilon Draconids
+MHY,mu Hydrids
+MIC,Microscopiids
+MID,May iota Draconids
+MKA,Daytime kappa Aquariids
+MKQ,May kappa Aquariids
+MLD,May lambda Draconids
+MLE,mu Leonids
+MLT,24 Leonis Minorids
+MLV,May lambda Virginids
+MLY,March Lyncids
+MMI,May Microscopiids
+MML,May mu Leonids
+MOC,March omicron Cygnids
+MON,December Monocerotids
+MPR,mu Perseids
+MPS,May psi Scorpiids
+MPV,May phi Virginids
+MSA,mu Sagittariids
+MSE,mu Serpentids
+MSR,July mu Serpentids
+MTA,m Taurids
+MTB,March 12 Bootids
+MUA,mu Aquariids
+MUC,May upsilon Cygnids
+MUL,mu Lyrids
+MUS,78 Ursae Majorids
+MVE,mu Velids
+MVL,May Vulpeculids
+MXA,May xi Aurigids
+MXD,March xi Draconids
+MZC,May zeta Cygnids
+MZE,March zeta Cygnids
+NAA,November alpha Aurigids
+NAC,November alpha Corvids
+NAL,Northern alpha Leonids
+NAN,nu Andromedids
+NAR,November nu Arietids
+NAS,November alpha Sextantids
+NAT,nu Arietids
+NAU,nu Aurigids
+NBO,nu Bootids
+NBP,November beta Pyxidids
+NCA,19 Canum Venaticids
+NCB,November Comae Berenicids
+NCC,Northern delta Cancrids
+NCQ,Northern chi Aquariids
+NCY,nu Cygnids
+NDA,Northern delta Aquariids
+NDD,November delta Draconids
+NDL,Northern delta Leonids
+NDR,nu Draconids
+NEC,November Cetids
+NED,November Draconids
+NER,November epsilon Eridanids
+NET,November eta Taurids
+NEV,November eta Virginids
+NFL,95 Leonids
+NGB,November gamma Bootids
+NGM,nu Geminids
+NGP,November gamma Pegasids
+NGV,Northern gamma Virginids
+NHD,November Hydrids
+NHE,90 Herculids
+NHR,9 Herculids
+NHY,nu Hydrids
+NIA,Northern iota Aquariids
+NID,November i Draconids
+NLD,November lambda Draconids
+NLI,Northern Librids
+NLL,Northern Librids Lupids
+NLM,November Leonis Minorids
+NLV,November lambda Velids
+NLY,November Lyncids
+NMA,Northern Daytime May Arietids
+NMD,November mu Draconids
+NMV,Northern March gamma Virginids
+NNA,99 Aquariids
+NOA,Northern October delta Arietids
+NOC,Northern Daytime omega Cetids
+NOO,November Orionids
+NOP,Northern May Ophiuchids
+NOR,Normids
+NPE,nu Pegasids
+NPH,nu Phoenicids
+NPI,Northern delta Piscids
+NPS,nu Piscids
+NPU,November Puppids
+NRC,November rho Cygnids
+NSA,Northern mu Sagittariids
+NSB,November sigma Bootids
+NSC,Northern omega Scorpiids
+NSE,Northern nu Serpentids
+NSS,Northern sigma Sagittariids
+NSU,November sigma Ursae Majorids
+NTA,Northern Taurids
+NUE,nu Eridanids
+NUM,nu Ursae Majorids
+NUP,nu Ophiuchids
+NUT,nu Taurids
+NVI,Northern March Virginids
+NXE,November xi Eridanids
+NZC,Northern June Aquilids
+NZP,November zeta Perseids
+NZT,November zeta Taurids
+OAB,October alpha Comae Berenicids
+OAC,October alpha Camelopardalids
+OAG,October Aurigids
+OAN,omicron Andromedids
+OAP,October alpha Pyxidids
+OAQ,omicron Aquariids
+OAR,October Arietid Complex
+OAT,October alpha Triangulids
+OAU,omicron Aurigids
+OAV,68 Virginids
+OBC,October beta Camelopardalids
+OBP,October beta Pyxidids
+OCA,omega Centaurids
+OCC,October Capricornids
+OCD,Octantids
+OCE,Southern Daytime omega Cetids
+OCG,October Cygnids
+OCH,October chi Andromedids
+OCN,Centaurid I Complex
+OCO,omicron Columbids
+OCP,October gamma Camelopardalids
+OCR,omega Carinids
+OCS,omega Cassiopeiids
+OCT,October Camelopardalids
+OCU,October Ursae Majorids
+OCY,omicron Cygnids
+ODR,omicron Draconids
+ODS,October delta Sextantids
+OEA,October epsilon Aurigids
+OEC,October epsilon Carinids
+OEE,October eta Eridanids
+OEH,78 Virginids
+OER,omicron Eridanids
+OES,62 Sagittariids
+OEV,October eta Virginids
+OGC,October gamma Cetids
+OGE,omega Geminids
+OHD,omega Hydrids
+OHY,omicron Hydrids
+OKD,October kappa Draconids
+OLE,omicron Leonids
+OLP,October Leporids
+OLS,omega Leonids
+OLV,October lambda Velids
+OLY,October Lyncids
+OMA,Omicron Ursae Majorids
+OMC,omega Capricornids
+OME,omega Eridanids
+OMG,omicron Geminids
+OMH,October mu Hydrids
+OMI,omicron Cetids
+OML,October mu Leonids
+OMO,October Monocerotids
+OMP,omicron Piscids
+OOE,omicron1 Eridanids
+OPA,omicron Pavonids
+OPC,omega Piscids
+OPE,omicron Perseids
+OPG,omicron Pegasids
+OPH,May Ophiuchid Complex
+OPL,pi Leonids
+OPU,October Puppids
+ORI,Orionids
+ORN,Northern chi Orionids
+ORS,Southern chi Orionids
+OSD,October 6 Draconids
+OSE,omega Serpentids
+OSG,omega Sagittariids
+OSP,omicron Serpentids
+OTA,130 Taurids
+OTH,110 Herculids
+OUI,October Ursae Minorids
+OUM,omega Ursae Majorids
+OUR,October alpha Ursae Minorids
+OVI,omicron Virginids
+OXP,October xi Perseids
+OZP,October zeta Perseids
+PAN,psi Andromedids
+PAQ,phi Aquariids
+PAR,psi1 Aurigids
+PAU,Piscis Austrinids
+PBO,phi Bootids
+PCA,psi Cassiopeiids
+PCE,phi Cetids
+PCI,42 Piscids
+PCS,phi Capricornids
+PCY,psi Cygnids
+PDF,phi Draconids
+PEG,mu Pegasids
+PER,Perseids
+PGE,phi Geminids
+PHC,phi Cancrids
+PHE,July Phoenicids
+PHO,Phoenicids
+PHP,phi Pegasids
+PIC,pi Cassiopeids
+PIE,pi Perseids
+PIH,pi Hydrids
+PIP,January pi Puppids
+PIS,29 Piscids
+PLE,phi Leonids
+POD,psi Draconids
+PON,91 Piscids
+POR,September pi Orionids
+POS,72 Ophiuchids
+PPC,Puppid Pyxidid Complex
+PPE,August phi Pegasids
+PPH,psi Phoenicids
+PPS,phi Piscids
+PPU,pi Puppids
+PSA,psi Aurigids
+PSI,psi1 Piscids
+PSO,pi6 Orionids
+PSP,psi Pegasids
+PSQ,psi3 Aquariids
+PSR,phi Serpentids
+PSU,psi Ursae Majorids
+PTA,phi Taurids
+PTS,p Taurids
+PUA,phi Ursae Majorids
+PUM,April psi Ursae Majorids
+PUP,gamma Puppids
+PUV,Puppid Velid I Complex
+PVE,b Puppids
+PVI,January pi Virginids
+PVL,psi Velids
+PXS,September xi Perseids
+PYX,Pyxidids
+QPE,Daytime q Pegasids
+QUA,Quadrantids
+RBO,rho Bootids
+RDR,rho Draconids
+RER,rho Eridanids
+RGE,rho Geminids
+RHC,rho Centaurid
+RLE,rho Leonids
+RLM,R Leonis Minorids
+RLY,R Lyrids
+ROR,rho Orionids
+RPH,rho Phoenicids
+RPI,rho Piscids
+RPU,rho Puppids
+RSE,Serpentids Coronae Borealids
+RTU,rho Taurids
+SAL,Southern alpha Leonids
+SAN,62 Andromedids
+SAP,Southern alpha Pegasids
+SAQ,September Aquariids
+SAR,September mu Arietids
+SAU,63 Aurigids
+SBO,sigma Bootids
+SCA,sigma Capricornids
+SCC,Southern delta Cancrids
+SCD,64 Cetids
+SCE,77 Cetids
+SCO,sigma Columbids
+SCP,17 Capricornids
+SCQ,Southern chi Aquariids
+SCS,September beta Cassiopeiids
+SCT,sigma Cetids
+SCU,Scutids
+SCV,6 Corvids
+SCY,63 Cygnids
+SDA,Southern delta Aquariids
+SDL,Southern delta Leonids
+SEC,September epsilon Columbids
+SED,September epsilon Draconids
+SEE,17 Eridanids
+SES,17 Sextantids
+SFD,64 Draconids
+SFG,74 Geminids
+SFO,sigma Fornacids
+SGC,sigma1 Cancrids
+SGE,March delta Geminids
+SGI,June Sagittariids
+SGM,68 Geminids
+SGP,September gamma Piscids
+SGV,Southern gamma Virginids
+SIA,Southern iota Aquariids
+SIC,September iota Cassiopeiids
+SIS,sigma Sagittariid Complex
+SJA,Southern July xi Arietids
+SLD,Southern lambda Draconids
+SLE,sigma Leonids
+SLI,Southern Librids
+SLL,Southern Librids Lupids
+SLM,7 Leonis Minorids
+SLY,September Lyncids
+SMA,Southern Daytime May Arietids
+SMV,Southern March gamma Virginids
+SND,69 Draconids
+SNS,Southern nu Serpentids
+SNT,September nu Taurids
+SOA,Southern October delta Arietids
+SOL,September October Lyncids
+SOO,September omicron Orionids
+SOP,Southern May Ophiuchids
+SOR,sigma Orionids
+SOS,September 72 Ophiuchids
+SOV,61 Virginids
+SPD,September psi1 Draconids
+SPE,September epsilon Perseids
+SPG,sigma Pegasids
+SPH,sigma Phoenicids
+SPI,Southern delta Piscids
+SPS,sigma Perseids
+SPU,sigma Puppids
+SRP,September rho Pegasids
+SSA,sigma Arietids
+SSC,Southern omega Scorpiids
+SSD,66 Draconids
+SSE,sigma Serpentids
+SSG,Southern mu Sagittariids
+SSH,77 Herculids
+SSR,16 Scorpiids
+SSS,Southern sigma Sagittariids
+SSX,6 Sextantids
+STA,Southern Taurids
+STC,September theta Capricornids
+STS,s Taurids
+SUA,73 Ursae Majorids
+SUC,September upsilon Cetids
+SUM,61 Ursae Majorids
+SUR,September Ursae Majorids
+SUT,September upsilon Taurids
+SVI,Southern March Virginids
+SXP,6 Puppids
+SZC,Southern June Aquilids
+SZE,September zeta Eridanids
+TAC,tau Capricornids
+TAG,theta Aurigids
+TAH,tau Herculids
+TAL,22 Aquilids
+TAQ,tau Aquariids
+TAR,tau Arietids
+TAS,Daytime theta Aurigids
+TAT,tau Taurids
+TBO,12 Bootids
+TCA,tau Cancrids
+TCB,theta Coronae Borealids
+TCD,theta Carinids
+TCE,Centaurid II Complex
+TCN,theta Centaurids
+TCR,theta Craterids
+TCS,32 Cassiopeiids
+TCT,tau Cetids
+TCV,Canum Venaticids Bootids
+TDE,13 Delphinids
+TEI,tau9 Eridanids
+TEL,Telescopiids
+TER,tau4 Eridanids
+TFE,35 Eridanids
+THA,November theta Aurigids
+THC,theta Cetids
+THD,12 Hydrids
+THO,30 Ophiuchids
+THP,3 Puppids
+THT,theta Hydrids
+THY,33 Hydrids
+TLA,2 Lacertids
+TLC,34 Lyncids
+TLE,theta Leonids
+TLM,32 Leonis Minorids
+TLR,12 Lacertids
+TLY,31 Lyncids
+TOB,26 Comae Berenicids
+TOD,23 Ophiuchids
+TOH,21 Herculids
+TOL,28 Lyncids
+TOP,tau Ophiuchids
+TOR,35 Comae Berenicids
+TOU,31 Ursae Majorids
+TPE,July theta Perseids
+TPG,31 Pegasids
+TPI,theta Piscids
+TPR,theta Perseids
+TPS,2 Pegasids
+TPU,tau Puppids
+TPY,theta Pyxidids
+TRD,October Taurids
+TRI,August Triangulids
+TSA,3 Sagittariids
+TSB,26 Bootids
+TSC,tau Sculptorids
+TSM,27 Monocerotids
+TSR,theta Serpentids
+TSX,25 Sextantids
+TTA,12 Taurids
+TTB,22 Bootids
+TTL,22 Lyncids
+TTR,theta Trianguli Australids
+TTS,theta2 Sagittariids
+TTT,13 Taurids
+TUM,theta Ursae Majorids
+TVI,theta Virginids
+TVL,35 Vulpeculids
+TVU,21 Vulpeculids
+TZA,20 Aquariids
+UAN,upsilon Andromedids
+UCA,upsilon1 Cassiopeiids
+UCE,upsilon Cetids
+UER,upsilon Eridanids
+ULI,upsilon Librids
+UMN,Northern December omega Ursae Majorids
+UMS,August Ursae Majorids
+UPA,upsilon Pavonids
+UPI,upsilon Piscids
+UPV,upsilon Virginids
+URS,Ursids
+USG,phi Ophiuchids
+UUM,upsilon Ursae Majorids
+UYL,UY Lyncids
+VAC,November A Carinids
+VCF,4 Canum Venaticids
+VCT,10 Canum Venaticids
+VEL,Puppid Velid II Complex
+VOL,Volantids
+XAR,xi Arietids
+XAU,xi Aurigids
+XCA,xi Cassiopeiids
+XCB,xi Coronae Borealids
+XCD,October Cetids
+XCE,xi Cetids
+XCS,xi2 Capricornids
+XDR,xi Draconids
+XGM,xi Geminids
+XHE,x Herculids
+XHY,xi Hydrids
+XIC,Daytime xi2 Cetids
+XIE,xi Eridanids
+XIN,xi1 Centaurids
+XIP,xi Perseids
+XLI,April chi Librids
+XLU,xi2 Lupids
+XRI,Daytime xi Orionids
+XRO,xi Orionids
+XSA,Daytime xi Sagittariids
+XSC,xi Scorpiids
+XUM,January xi Ursae Majorids
+XVI,December chi Virginids
+XXL,xi2 Librids
+YDR,Y Draconids
+YOP,Y Ophiuchids
+ZAN,zeta Antliids
+ZAR,zeta Arietids
+ZBO,zeta Bootids
+ZCA,Daytime zeta Cancrids
+ZCE,zeta Cetids
+ZCM,zeta Canis Minorids
+ZCN,zeta Cancrids
+ZCS,zeta Cassiopeiids
+ZCY,zeta Cygnids
+ZDR,zeta Draconids
+ZED,July zeta Draconids
+ZER,zeta Eridanids
+ZEV,zeta Virginids
+ZLE,zeta Leonids
+ZOP,zeta Ophiuchids
+ZPA,zeta Pavonids
+ZPE,Daytime zeta Perseids
+ZPH,zeta Phoenicids
+ZPI,zeta Piscids
+ZPU,zeta Puppids
+ZSE,zeta Serpentids
+ZTA,zeta Taurids

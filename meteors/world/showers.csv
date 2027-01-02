@@ -1,0 +1,93 @@
+code,name,meteors,peak,from,to,share_at_peak_pct,speed_km_s
+GEM,Geminids,160024,12-14,12-12,12-15,88,34
+PER,Perseids,215742,08-12,08-01,08-18,77,59
+QUA,Quadrantids,18792,01-04,01-03,01-04,62,40
+LYR,April Lyrids,14417,04-23,04-21,04-24,49,47
+ORI,Orionids,81697,10-23,10-14,11-02,47,66
+SDA,Southern delta Aquariids,56260,07-30,07-23,08-09,44,40
+ETA,eta Aquariids,37482,05-08,04-29,05-19,39,66
+LEO,Leonids,22282,11-19,11-12,11-25,30,70
+URS,Ursids,3712,12-22,12-22,12-22,28,33
+CAP,alpha Capricornids,22971,07-31,07-23,08-09,23,22
+NTA,Northern Taurids,52151,11-10,10-19,12-08,19,28
+STA,Southern Taurids,77362,11-02,09-25,12-06,19,28
+HYD,sigma Hydrids,25441,12-05,11-27,12-23,18,59
+MON,December Monocerotids,10825,12-11,12-02,12-22,12,41
+DKD,December kappa Draconids,3538,12-03,12-01,12-10,11,44
+XCS,xi2 Capricornids,7340,07-22,07-10,07-23,11,24
+NOO,November Orionids,13546,12-01,11-12,12-13,10,43
+SPE,September epsilon Perseids,6288,09-10,09-06,09-19,10,64
+COM,Comae Berenicids,18450,12-19,12-05,01-28,10,63
+THA,November theta Aurigids,3967,12-06,11-25,12-06,9,33
+GDR,July gamma Draconids,1835,07-29,07-26,07-31,9,28
+ZCS,zeta Cassiopeiids,3792,07-16,07-09,07-19,9,57
+ELY,eta Lyrids,2075,05-11,05-07,05-13,8,44
+EVE,e Velids,8742,12-06,11-26,12-19,8,42
+OCU,October Ursae Majorids,1918,10-16,10-15,10-19,7,55
+AIC,August iota Cetids,10186,08-11,08-10,09-13,7,37
+EVI,eta Virginids,3975,03-19,03-07,03-26,7,27
+PPS,phi Piscids,13701,06-24,06-06,08-04,6,66
+LMI,Leonis Minorids,3867,10-23,10-17,10-30,6,61
+JPE,July Pegasids,4173,07-11,07-05,08-02,5,64
+NZC,Northern June Aquilids,10900,07-02,06-09,08-06,5,39
+NDA,Northern delta Aquariids,13804,08-19,07-22,09-15,5,38
+SSG,Southern mu Sagittariids,4627,06-18,06-05,07-04,5,25
+ERI,eta Eridanids,9646,08-05,07-13,08-29,5,64
+CAN,c Andromedids,5835,07-09,06-23,07-29,5,57
+ACE,alpha Centaurids,1789,02-02,01-28,02-12,4,59
+OHY,omicron Hydrids,3673,01-29,01-12,02-16,4,58
+DAD,December alpha Draconids,7453,01-01,11-10,01-02,4,41
+ORS,Southern chi Orionids,10285,11-28,11-10,01-02,4,27
+SZC,Southern June Aquilids,6303,07-10,06-18,08-04,4,39
+AND,Andromedids,3321,11-28,10-30,12-01,3,17
+NUE,nu Eridanids,17994,09-10,08-23,11-07,3,66
+BTR,beta Triangulids,3489,07-22,07-14,08-08,3,64
+LOP,lambda Ophiuchids,2917,06-01,05-20,06-20,3,22
+ACD,August Caelids,3576,08-02,07-15,08-18,3,47
+AVB,alpha Virginids,3307,04-17,03-31,05-14,3,19
+AHY,alpha Hydrids,4159,12-30,12-18,01-21,3,44
+FAN,49 Andromedids,4280,07-27,06-27,07-28,3,59
+TPY,theta Pyxidids,2354,12-02,11-29,12-15,3,62
+DLI,mu Virginids,1934,04-24,04-12,05-02,3,30
+AUD,August Draconids,4095,08-20,08-04,08-28,3,22
+EGE,epsilon Geminids,5959,10-23,09-28,11-06,3,69
+ARC,April rho Cygnids,3796,04-07,03-16,05-07,2,42
+PIH,pi Hydrids,3508,01-29,01-12,03-08,2,70
+PSO,pi6 Orionids,3458,09-03,08-27,09-22,2,65
+DSV,December sigma Virginids,4131,12-20,11-24,01-30,2,66
+SLY,September Lyncids,1744,09-12,09-07,09-22,2,59
+AMD,August mu Draconids,1985,08-28,08-18,09-05,2,21
+TCA,tau Cancrids,4246,10-23,09-21,11-09,2,67
+TCD,theta Carinids,2060,12-24,12-16,01-24,2,48
+TLY,31 Lyncids,5115,09-28,09-02,10-20,2,66
+AGC,August gamma Cepheids,1547,08-29,08-21,09-06,2,44
+XVI,December chi Virginids,2156,12-10,11-30,01-01,2,68
+PAU,Piscis Austrinids,1932,08-04,07-25,08-24,2,43
+OER,omicron Eridanids,6948,11-04,09-28,12-03,2,29
+ORN,Northern chi Orionids,4205,12-17,11-20,01-10,2,27
+NIA,Northern iota Aquariids,8312,09-12,08-13,10-27,2,28
+EHY,eta Hydrids,2982,12-07,11-26,12-29,2,62
+CVE,c Velids,1610,12-24,12-17,01-09,2,42
+JXA,July xi Arietids,4631,07-06,06-21,09-06,2,69
+KCG,kappa Cygnids,2528,08-15,07-28,08-28,2,22
+CCY,chi Cygnids,2400,09-19,08-23,09-24,2,15
+AUR,Aurigids,2628,09-01,08-19,09-19,2,66
+NHE,90 Herculids,2149,04-23,04-01,05-01,2,40
+MVE,mu Velids,1854,12-23,12-08,01-07,2,56
+ECV,eta Corvids,3434,01-16,12-26,02-21,2,67
+BEQ,beta Equuleids,2766,06-30,06-09,07-20,2,35
+ANP,August nu Perseids,2181,08-24,08-13,09-18,1,67
+OMG,omicron Geminids,1909,09-06,08-19,09-28,1,59
+DGE,December delta Eridanids,1505,12-06,11-10,12-22,1,25
+DCO,delta Corvids,3901,01-01,12-16,02-24,1,70
+TUM,theta Ursae Majorids,1777,12-04,11-05,12-23,1,54
+TTA,12 Taurids,1811,08-25,08-22,10-09,1,65
+DBC,,1744,12-22,12-01,01-15,1,37
+CTA,chi Taurids,3172,10-27,10-07,11-24,1,42
+SCE,77 Cetids,2204,08-22,08-12,08-23,1,66
+ASX,alpha Sextantids,3162,11-09,10-05,12-22,1,69
+BPE,beta Perseids,1682,07-30,07-14,08-12,1,61
+SXO,,2341,10-09,09-21,10-16,1,70
+RPU,rho Puppids,2085,11-12,10-27,12-03,1,58
+NAC,November alpha Corvids,2034,12-04,11-14,01-07,1,67
+ACA,alpha Canis Majorids,2203,11-27,11-03,12-21,1,44
