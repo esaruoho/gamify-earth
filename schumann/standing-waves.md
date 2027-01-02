@@ -2,7 +2,7 @@
 
 **We can calculate where they are. Each one stands still around its own lightning flash, but it lasts only a fraction of a second. The sum of them all moves with the world's storms.**
 
-This is a calculation, not a measurement.
+This is a calculation, not a measurement. **[Try it on the map](https://esaruoho.github.io/gamify-earth/#SCHUMANN)**: tap anywhere to let lightning strike there. The map uses other lightning than the picture below (FLASHMAP, 2019 to 2025, table made by [map-tables.py](map-tables.py)), so its Africa is brighter, though still too dim.
 
 ![Where the three lowest notes are strong and weak](standing-waves.png)
 

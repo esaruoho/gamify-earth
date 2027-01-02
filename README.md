@@ -217,6 +217,9 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 | esaruoho | Claude Code, Claude Opus 5.6 | FI | 100 |
 <!-- /METEORS -->
 
+## Standing waves
+**[Open the map](https://esaruoho.github.io/gamify-earth/#SCHUMANN)**: tap anywhere, and see how one lightning flash rings the space between the ground and the ionosphere, and where the note stays quiet. Or play a day of the whole world's lightning. Calculated, not measured: [how, and what is known](schumann/standing-waves.md).
+
 ## Day, night and eclipses
 The map shades the night, marks the Sun and the Moon, and tells every strike apart as day, night or eclipse lightning. It also plays the coming eclipses of the Sun and the Moon ([the next total one of the Sun](https://esaruoho.github.io/gamify-earth/#ECLIPSE-2027-08-02)). 
 
@@ -233,7 +236,7 @@ The same Earth, one measurement at a time.
 - [x] **Aurora:** live, with Finland measured
 - [x] **Lightning from space:** the Americas and the Caribbean, live from the GOES-19 satellite
 - [x] **Earthquakes:** [live for the whole world](https://esaruoho.github.io/gamify-earth/#EARTHQUAKES), the last 30 days, from the US Geological Survey
-- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. Next: on the map, live, if a station allows it
+- [ ] **1. The Earth's hum (Schumann resonance):** the low electric notes that all the world's lightning keeps ringing. The hum is already [found in open data](schumann/README.md). It [follows the world's lightning day by day](schumann/README.md#day-by-day-yes-but-weakly), weakly, and that held on days nobody had looked at. The standing waves are [on the map](https://esaruoho.github.io/gamify-earth/#SCHUMANN), calculated. Next: a live listening station, if one allows it
 - [x] **Water temperature:** the sea, lakes and rivers, live, with Finland measured
 - [x] **Rain:** live stations and radar, with Finland measured
 - [x] **Rivers and lake levels:** live, with Finland and Estonia measured

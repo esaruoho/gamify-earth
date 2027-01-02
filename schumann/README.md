@@ -8,7 +8,7 @@ The Earth has about 50 lightning flashes every second. Each one rings the space 
 
 The first note was two to three times stronger in the day than at night: strongest at 12 UTC in the north-south coil and at 16 UTC in the east-west coil. That is one day at one place, so it shows only that the hum changes, as storms move around the Earth.
 
-**Where is it strong, and does it stand still?** [Calculated, with a map](standing-waves.md).
+**Where is it strong, and does it stand still?** [Calculated](standing-waves.md), and [on the map](https://esaruoho.github.io/gamify-earth/#SCHUMANN).
 
 ## How it is measured
 - **With coils.** Tens of thousands of turns of thin wire around a long core of metal that gathers magnetic fields. Two coils, one north-south and one east-west.
