@@ -196,7 +196,7 @@ Finland's lakes and rivers: 78 places read every day, the oldest since 1916, and
 <!-- /AIR -->
 
 ## The ozone layer
-**[Open the ozone map](https://esaruoho.github.io/gamify-earth/#OZONE)**: the whole Earth as NASA's satellite sees it. Tap anywhere to read how thick it is. Finland is measured since 1990: **[whether it is healing there is not settled, but it clearly follows the weather](ozone/FI/test.md)**. **[312 stations](ozone/waiting.csv) in more than 80 countries are waiting for a player**, in one open file: [how to play](OZONE.md).
+**[Open the ozone map](https://esaruoho.github.io/gamify-earth/#OZONE)**: the whole Earth as NASA's satellite sees it. Tap anywhere to read how thick it is. Finland is measured since 1990: **[whether it is healing there is not settled, but it clearly follows the weather](ozone/FI/test.md)**. **[Over 300 stations](ozone/waiting.csv) in more than 80 countries are waiting for a player**, in one open file: [how to play](OZONE.md).
 
 <!-- OZONE -->
 **1 of 239 countries and territories are measured.**
