@@ -32,3 +32,5 @@ There are about 50 a second, so the rings fill each other in. In the sum no plac
 Take the raw hum of the Sierra Nevada station ([open data](README.md#open-data)) at the moments of single very strong flashes whose place is known. At 10,000 km the lowest note should be weak in the electric field and strong in the coils. The station has coils only, so look for flashes near it and far from it, and compare the three notes.
 
 Run it again: `standing-waves.py wglc_timeseries_30m_daily.nc`. Lightning: WGLC by Kaplan and Lau, so the picture is CC BY-SA 4.0.
+
+**Standing waves that do keep their places:** [the sea in the Gulf of Finland](../sealevel/FI/standing-wave.md).

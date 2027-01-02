@@ -44,3 +44,5 @@ Over the last 30 years (1996-2025) the sea rose against the shore at Hamina (2.2
 - Nothing here is a forecast or a flood warning.
 
 **Run it again:** `fetch.py`, `test.py`, `tables.py`, then `sealevel/draw.py`. The monthly means come from [PSMSL](https://psmsl.org/data/obtaining/), the GPS rates from the [Nevada Geodetic Laboratory](https://geodesy.unr.edu/) (Blewitt, Hammond and Kreemer 2018, file midas.IGS14.txt). All numbers: [result.json](result.json).
+
+**Also:** [the standing waves of the Gulf of Finland](standing-wave.md), which have kept their places for 55 years.
